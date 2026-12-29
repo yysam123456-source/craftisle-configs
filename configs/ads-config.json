@@ -1,1 +1,1 @@
-{"enabled": true, "monetag": true, "adsense": false, "updatedAt": "2026-06-23T10:00:00.000Z", "note": "Set enabled to false to disable all ads. Set monetag/adsense to control per-platform."}
+{"enabled": false, "monetag": false, "adsense": false, "updatedAt": "2026-12-29T11:35:03.000Z", "note": "2026-12-29 全站广告关闭：申请 AdSense 审核前先停掉现有第三方广告（Monetag vignette），避免审核期间出现与 AdSense 政策冲突的广告位。审核通过后再按 adsense 单开关恢复。"}
