@@ -1,1 +1,31 @@
-{"enabled": false, "monetag": false, "adsense": false, "updatedAt": "2026-12-29T11:35:03.000Z", "note": "2026-12-29 全站广告关闭：申请 AdSense 审核前先停掉现有第三方广告（Monetag vignette），避免审核期间出现与 AdSense 政策冲突的广告位。审核通过后再按 adsense 单开关恢复。"}
+{
+  "version": 2,
+  "updatedAt": "2026-12-30T06:50:00.000Z",
+  "killSwitch": false,
+  "defaults": {
+    "monetag": false,
+    "adsense": false,
+    "adsenseLoader": true
+  },
+  "sites": {
+    "craftisle.com": {
+      "monetag": false,
+      "adsense": false,
+      "adsenseLoader": true,
+      "note": "主站：审核期只加载 AdSense SDK，不上广告位"
+    },
+    "www.craftisle.com": {
+      "monetag": false,
+      "adsense": false,
+      "adsenseLoader": true
+    },
+    "*.craftisle.com": {
+      "monetag": false,
+      "adsense": false,
+      "adsenseLoader": true,
+      "note": "全部子站默认继承：不开广告位"
+    }
+  },
+  "enabled": false,
+  "note": "多站点广告总开关。killSwitch=true 一键全站关；sites 按 hostname 覆写；未命中走 defaults；任何一层取不到配置客户端均按全关处理（fail-closed）。顶层 enabled 仅为旧版客户端兼容字段，v2 下以 sites/defaults 为准。"
+}
